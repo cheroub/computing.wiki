@@ -18,6 +18,7 @@ Prerequisite:
 - Download one from [Rufus Official Homepage](https://rufus.ie/).
 - [cheroub only] Use the one at heroNAS::Depot/Win10onUSB/rufus-3.20.exe
 - Set as below:
+
 ![rufus](https://user-images.githubusercontent.com/7474651/185745889-2987cec1-2a38-408e-bff0-8f2446436cf6.jpg)
 
 ### Reboot on your external SSD
